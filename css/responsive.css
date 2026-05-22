@@ -1,0 +1,18 @@
+@media (max-width: 1024px) {
+    .container { padding: 0 2rem; }
+    nav { padding: 1.5rem 2rem; }
+    .intro { grid-template-columns: 1fr; gap: 4rem; }
+    .menu-grid { grid-template-columns: 1fr; }
+    .contact-container { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+    section { padding: 4rem 0; }
+    .hero-title { font-size: 3.5rem; }
+    .timeline::before { left: 0; }
+    .timeline-item { width: 100%; margin-left: 0 !important; padding-left: 2rem; }
+    .timeline-item::after { left: -5px; }
+    .nav-links { display: none; }
+    .modal-content { padding: 3rem 1.5rem; width: 95%; }
+    .close-modal { right: 1.5rem; }
+}

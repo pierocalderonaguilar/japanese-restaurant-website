@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAIZEN FUSION | Chef Takahashi - Experiencia Gastronómica Japonesa</title>
+    <meta name="description" content="Descubre la alta cocina japonesa fusión del Chef Takahashi. Experiencias gastronómicas premium, eventos privados y consultoría culinaria en Europa.">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ============================= -->
+    <!-- Header / Navigation           -->
+    <!-- ============================= -->
+    <nav id="main-nav">
+        <div class="logo">KAIZEN</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#filosofia">Filosofía</a></li>
+            <li><a href="#creaciones">Creaciones</a></li>
+            <li><a href="#historia">Trayectoria</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="nav-cta">
+            <a href="#contacto" class="btn-premium">Reservar</a>
+        </div>
+    </nav>
+
+    <!-- ============================= -->
+    <!-- Hero                          -->
+    <!-- ============================= -->
+    <header class="hero" id="inicio">
+        <div class="hero-video-container">
+            <img src="assets/images/hero/hero.png" alt="Chef Takahashi Cooking">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <p class="hero-subtitle">Alta Cocina Fusión Japonesa</p>
+            <h1 class="hero-title serif">KAIZEN BY <br>TAKAHASHI</h1>
+            <div class="cta-group">
+                <a href="#creaciones" class="btn-premium solid">Explorar Menú</a>
+                <a href="#contacto" class="btn-premium">Cena Privada</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================= -->
+    <!-- About Chef / Philosophy       -->
+    <!-- ============================= -->
+    <section class="container intro reveal" id="filosofia">
+        <div class="intro-text">
+            <h2 class="serif">La Precisión es <br>un Arte Silencioso</h2>
+            <p>Formado en los templos del Omakase en Kyoto y perfeccionado en las cocinas vanguardistas de París, el Chef Takahashi fusiona la disciplina técnica japonesa con la libertad creativa europea.</p>
+            <p>Cada plato es un diálogo entre dos mundos, una búsqueda constante de la perfección que honra el concepto de 'Kaizen': mejora continua.</p>
+            <a href="#historia" class="btn-premium">Nuestra Historia</a>
+        </div>
+        <div class="intro-image">
+            <img src="assets/images/chef/chef.png" alt="Chef Takahashi Portrait">
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- Featured Dishes               -->
+    <!-- ============================= -->
+    <section class="container" id="creaciones">
+        <div class="section-heading reveal">
+            <p class="hero-subtitle">Selección de Autor</p>
+            <h2 class="serif">Creaciones Emblemáticas</h2>
+        </div>
+
+        <div class="menu-grid">
+            <article class="menu-item reveal">
+                <div class="menu-item-img">
+                    <img src="assets/images/dishes/dish-1.png" alt="Wagyu & Gold">
+                </div>
+                <div class="menu-item-info">
+                    <h3 class="serif">Wagyu & Oro</h3>
+                    <span class="price">45€</span>
+                </div>
+                <p>Tartar de Wagyu A5, lámina de oro de 24k, erizo de mar y emulsión de yuzu trufado.</p>
+            </article>
+
+            <article class="menu-item reveal">
+                <div class="menu-item-img">
+                    <img src="assets/images/dishes/dish-2.png" alt="Otoro Truffled Nigiri">
+                </div>
+                <div class="menu-item-info">
+                    <h3 class="serif">Otoro Trufado</h3>
+                    <span class="price">38€</span>
+                </div>
+                <p>Nigiri de atún de aleta azul a la brasa con láminas de trufa negra fresca y sal de Maldon.</p>
+            </article>
+        </div>
+
+        <div class="text-center mt-4 reveal">
+            <a href="javascript:void(0)" class="btn-premium" id="open-menu">Ver Menú Completo</a>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- Menu Modal                    -->
+    <!-- ============================= -->
+    <div id="menu-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+
+            <div class="modal-header">
+                <p class="hero-subtitle">Carta Completa</p>
+                <h2 class="serif">Degustación & Maridaje</h2>
+            </div>
+
+            <div class="modal-body">
+                <div class="menu-category">
+                    <h3 class="serif category-title">Entrantes Fríos</h3>
+                    <div class="menu-list-item">
+                        <span>Ostras con Ponzu y Huevas de Salmón (3 uds)</span>
+                        <span class="dot-line"></span>
+                        <span>24€</span>
+                    </div>
+                    <div class="menu-list-item">
+                        <span>Usuzukuri de Hamachi con Jalapeño</span>
+                        <span class="dot-line"></span>
+                        <span>28€</span>
+                    </div>
+                    <div class="menu-list-item">
+                        <span>Ensalada de Algas Premium y Sésamo Negro</span>
+                        <span class="dot-line"></span>
+                        <span>18€</span>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3 class="serif category-title">Platos Principales</h3>
+                    <div class="menu-list-item">
+                        <span>Black Cod Miso Marinado (Tradicional)</span>
+                        <span class="dot-line"></span>
+                        <span>42€</span>
+                    </div>
+                    <div class="menu-list-item">
+                        <span>Tataki de Atún Bluefin con Foie Gras</span>
+                        <span class="dot-line"></span>
+                        <span>45€</span>
+                    </div>
+                    <div class="menu-list-item">
+                        <span>Arroz con Pato y Trufa de Temporada</span>
+                        <span class="dot-line"></span>
+                        <span>36€</span>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3 class="serif category-title">Sake & Cocktails</h3>
+                    <div class="menu-list-item">
+                        <span>Junmai Daiginjo "Blue Lotus" (Copa)</span>
+                        <span class="dot-line"></span>
+                        <span>16€</span>
+                    </div>
+                    <div class="menu-list-item">
+                        <span>Yuzu Martini Signature</span>
+                        <span class="dot-line"></span>
+                        <span>18€</span>
+                    </div>
+                    <div class="menu-list-item">
+                        <span>Japanese Highball (Suntory Toki)</span>
+                        <span class="dot-line"></span>
+                        <span>14€</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <p>* Todos los ingredientes son de origen sostenible y temporada.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================= -->
+    <!-- Experience Timeline           -->
+    <!-- ============================= -->
+    <section class="container timeline-section" id="historia">
+        <div class="section-heading reveal">
+            <p class="hero-subtitle">Trayectoria Internacional</p>
+            <h2 class="serif">El Camino del Chef</h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <span class="timeline-year">2015 - 2018</span>
+                <h4 class="serif">Kyoto Roots</h4>
+                <p>Aprendizaje en el prestigioso restaurante Omakase Matsu, especializándose en el arte del corte de pescado.</p>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="timeline-year">2019 - 2021</span>
+                <h4 class="serif">L'Atelier Paris</h4>
+                <h4 class="serif">L'Atelier Paris</h4>
+                <p>Sous-chef en París, integrando técnicas de reducción y fermentación francesa en la base japonesa.</p>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="timeline-year">2022 - Presente</span>
+                <h4 class="serif">Kaizen Europe</h4>
+                <p>Lanzamiento de su firma personal, ofreciendo experiencias exclusivas en Londres, Madrid y Milán.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- Gallery                       -->
+    <!-- ============================= -->
+    <section class="container reveal">
+        <div class="section-heading--compact">
+            <h2 class="serif">Visión Estética</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="assets/images/hero/hero.png" alt="Action Shot">
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/dishes/dish-1.png" alt="Detail 1">
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/dishes/dish-2.png" alt="Detail 2">
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- Contact                       -->
+    <!-- ============================= -->
+    <section class="container" id="contacto">
+        <div class="contact-container">
+            <div class="contact-info reveal">
+                <p class="hero-subtitle">Reservas & Eventos</p>
+                <h2 class="serif">Inicie una <br>Conversación</h2>
+                <p class="mb-3">Para consultas sobre eventos privados, masterclasses o colaboraciones, por favor complete el formulario.</p>
+
+                <div class="contact-details">
+                    <p><strong>Ubicación:</strong> Milán, Italia / Disponible en toda Europa</p>
+                    <p><strong>Email:</strong> info@takahashifusion.com</p>
+                    <p><strong>WhatsApp:</strong> +39 333 444 5555</p>
+                </div>
+            </div>
+
+            <form class="contact-form reveal">
+                <div class="form-group">
+                    <label>Nombre Completo</label>
+                    <input type="text" placeholder="Ej. Alejandro Rossi" required>
+                </div>
+                <div class="form-group">
+                    <label>Correo Electrónico</label>
+                    <input type="email" placeholder="alejandro@empresa.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Tipo de Experiencia</label>
+                    <input type="text" placeholder="Cena Privada / Masterclass / Evento">
+                </div>
+                <div class="form-group">
+                    <label>Mensaje</label>
+                    <textarea rows="4" placeholder="Cuéntenos sobre sus planes..."></textarea>
+                </div>
+                <button type="submit" class="btn-premium solid full-width">Enviar Solicitud</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- Footer                        -->
+    <!-- ============================= -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" aria-label="Vimeo"><i class="fab fa-vimeo"></i></a>
+            </div>
+            <p class="footer-bottom">© 2026 TAKAHASHI FUSION ARTISTRY. DISEÑADO PARA LA EXCELENCIA.</p>
+        </div>
+    </footer>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/scroll.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
